@@ -6,7 +6,7 @@
 <!-- default badges end -->
 # DevExpress Reports for ASP.NET Core — Integrate an AI Assistant (Azure OpenAI)
 
-This example is an ASP.NET Core application with integrated DevExpress Reports and an AI assistant. User requests and assistant responses are displayed on-screen using the DevExtreme Chat ([`dxChat`](https://js.devexpress.com/jQuery/Documentation/24_2/ApiReference/UI_Components/dxChat/)) component.
+This example is an ASP.NET Core application with integrated DevExpress Reports and an AI assistant. User requests and assistant responses are displayed on-screen using the DevExtreme Chat ([`dxChat`](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxchat/)) component.
 
 The AI assistant's role depends on associated DevExpress Reports component:
 
@@ -178,7 +178,7 @@ See the following files for implementation details:
 
 #### Communicate with the Assistant
 
-Each time a user sends a message, the [`onMessageEntered`](https://js.devexpress.com/jQuery/Documentation/24_2/ApiReference/UI_Components/dxChat/Configuration/#onMessageEntered) event handler passes the request to the assistant:
+Each time a user sends a message, the [`onMessageEntered`](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxchat/configuration/) event handler passes the request to the assistant:
 
 ```js
 //...
@@ -343,7 +343,7 @@ onMessageEntered: async (e) => {
 
 ## Documentation 
 
-- [AI-powered Extensions for DevExpress Reporting](https://docs.devexpress.com/XtraReports/405211/ai-powered-functionality/ai-for-devexpress-reporting?v=24.2)
+- [AI-powered Extensions for DevExpress Reporting](https://docs.devexpress.com/XtraReports/405211/ai-powered-functionality/ai-for-devexpress-reporting)
 
 ## More Examples
 
