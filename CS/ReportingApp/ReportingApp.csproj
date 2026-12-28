@@ -53,7 +53,7 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.10" />
     <PackageReference Include="Microsoft.Extensions.AI" Version="10.8.0" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.8.0" />
-    <PackageReference Include="System.Data.SQLite" Version="2.0.3" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
     <PackageReference Include="DevExpress.AspNetCore.Reporting" Version="26.1.5" />
     <PackageReference Include="DevExpress.Drawing.Skia" Version="26.1.5" />
     <PackageReference Include="BuildBundlerMinifier" Version="3.2.449" />
